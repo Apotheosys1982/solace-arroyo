@@ -1,9 +1,9 @@
 <p align="center"><sub>BARROS SPATIAL &nbsp; / &nbsp; RESIDENTIAL VISUALIZATION</sub></p>
 <h1 align="center">Solace — Arroyo</h1>
 <p align="center"><strong>How much of a garden can you see from a 543-square-foot home?</strong></p>
-<p align="center"><a href="https://apotheosys1982.github.io/solace-arroyo/"><img src="docs/badges/launch.svg" alt="Explore in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/solace-arroyo/watch.html"><img src="docs/badges/watch.svg" alt="Watch 47 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/solace-arroyo/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 16.13 MB"></a></p>
+<p align="center"><a href="https://barros-arroyo.netlify.app/"><img src="docs/badges/launch.svg" alt="Explore in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/solace-arroyo/watch.html"><img src="docs/badges/watch.svg" alt="Watch 47 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/solace-arroyo/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 16.13 MB"></a></p>
 
-[![A timber and plaster garden home framed by palms](docs/cover.jpg)](https://apotheosys1982.github.io/solace-arroyo/)
+[![A timber and plaster garden home framed by palms](docs/cover.jpg)](https://barros-arroyo.netlify.app/)
 
 Walk past the citrus planters and look through the glass beside the porch chairs. Step inside, turn toward the garden and compare the view through the window with the reflections you saw outside.
 

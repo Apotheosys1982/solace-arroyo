@@ -1,0 +1,9 @@
+{
+  "owner": "Apotheosys1982/barros-renderforge",
+  "commit": "7728aa887be9359184da2af4f52a21352a0c035f",
+  "version": "2.0.0-rc.2",
+  "sha256": "5071cb6a2fb33eb33ac2f814ec5aade4e1f96ad35ba779a891ed925a8d4460d9",
+  "artifact": "c6b580842966a42420d488bb000ede714ebfd2f34b8cbe743fa731f073cf2ab8",
+  "entry": "src/index.js",
+  "profile": "compact"
+}

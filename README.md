@@ -38,3 +38,7 @@ This showcase contains the playable build, in-engine captures and an edited walk
 [Open Solace — Arroyo](https://barros-arroyo.netlify.app/) · [Install identity and release notes](presentation/RELEASE.md)
 
 [![Public preview for Solace — Arroyo](presentation/files/barros-card-7f80310ece.jpg)](https://barros-arroyo.netlify.app/)
+
+## Shared renderer
+
+This offline edition embeds [RenderForge v2.0.0-rc.2](https://github.com/Apotheosys1982/barros-renderforge/releases/tag/v2.0.0-rc.2). The scene owns the architectural plan, glazing regions, material images and camera route. See [engine lock](renderforge.lock.json) and [recovery evidence](BLACKBOX.json). The compact and full texture profiles are compared separately.

@@ -1,0 +1,328 @@
+{
+  "baseline": "4bf40cf79ce623fcff5b538f28a06626c9d601795fd01b37ffd07b2537fece42",
+  "hosted": "b852b7a96b7a1b20ec728eeda3f2eacd947bbacc21ac43415e901a2fc5dba9c8",
+  "smoke": {
+    "file": "Arroyo-RF-compact.html",
+    "hash": "c6b580842966a42420d488bb000ede714ebfd2f34b8cbe743fa731f073cf2ab8",
+    "chrome": "159.0.8154.113",
+    "bad": [],
+    "poses": [
+      [
+        "street",
+        0
+      ],
+      [
+        "living",
+        0
+      ],
+      [
+        "kitchen",
+        0
+      ],
+      [
+        "bedroom",
+        0
+      ],
+      [
+        "bath",
+        0
+      ],
+      [
+        "porch",
+        0
+      ],
+      [
+        "east",
+        0
+      ],
+      [
+        "rear",
+        0
+      ],
+      [
+        "detail",
+        0
+      ],
+      [
+        "garden",
+        0
+      ],
+      [
+        "listing",
+        0
+      ],
+      [
+        "lawn",
+        0
+      ],
+      [
+        "threshold",
+        0
+      ],
+      [
+        "glass",
+        0
+      ],
+      [
+        "stucco",
+        0
+      ]
+    ],
+    "params": {
+      "length": 9,
+      "terrace": 1.93,
+      "windowWidth": 2.2,
+      "frame": "iron",
+      "sofaOffset": 0
+    },
+    "width": 2.2,
+    "barrier": false,
+    "shell": {
+      "isBox3": true,
+      "min": {
+        "x": -4.502999782562256,
+        "y": -0.4320000112056732,
+        "z": -2.8559999465942383
+      },
+      "max": {
+        "x": 4.55049991607666,
+        "y": 2.7799999713897705,
+        "z": 2.799999952316284
+      }
+    },
+    "glazing": [
+      "iron",
+      "bronze",
+      "glass",
+      "EPDM",
+      "travertine",
+      "linen"
+    ],
+    "mirrors": 1,
+    "probes": [
+      {
+        "invalid": 15,
+        "blocked": 4388,
+        "filtered": 40312,
+        "nonfinite": 0,
+        "edges": 4197,
+        "repaired": 12,
+        "unresolved": 3
+      },
+      {
+        "invalid": 15,
+        "blocked": 4570,
+        "filtered": 40130,
+        "nonfinite": 0,
+        "edges": 4261,
+        "repaired": 12,
+        "unresolved": 3
+      }
+    ],
+    "hdr": 960,
+    "assemblies": 15
+  },
+  "paired": {
+    "bedroom": {
+      "sha256": "c92e7af90393b51ba3ac214a8722521621bb0f0a87fe6d027ca6cde4c6783987",
+      "ms": 74.09999999403954,
+      "profile": "2.0.0-rc.2",
+      "geom": {
+        "geometries": 171,
+        "textures": 63
+      },
+      "camera": [
+        "bedroom",
+        [
+          1.04,
+          1.4,
+          1.56
+        ],
+        [
+          4.04,
+          0.87,
+          1.03
+        ],
+        67
+      ],
+      "mae": 0,
+      "n": 0,
+      "max": 0
+    },
+    "living": {
+      "sha256": "0ecb36d9541b45dba2310a877807ec327145215574a001e62afd3f2207538bfb",
+      "ms": 59.79999999701977,
+      "profile": "2.0.0-rc.2",
+      "geom": {
+        "geometries": 171,
+        "textures": 63
+      },
+      "camera": [
+        "living",
+        [
+          0.49,
+          1.38,
+          2.22
+        ],
+        [
+          -2.33,
+          1.02,
+          -0.59
+        ],
+        66
+      ],
+      "mae": 0,
+      "n": 0,
+      "max": 0
+    },
+    "street": {
+      "sha256": "bd447a691ff585884399fe4619271e763b0e37ec48167ddea8bc1009b76ffda6",
+      "ms": 118.59999999403954,
+      "profile": "2.0.0-rc.2",
+      "geom": {
+        "geometries": 171,
+        "textures": 63
+      },
+      "camera": [
+        "street",
+        [
+          0.76,
+          1.4,
+          12.34
+        ],
+        [
+          0,
+          1.35,
+          2.18
+        ],
+        43
+      ],
+      "mae": 0,
+      "n": 0,
+      "max": 0
+    },
+    "glass": {
+      "sha256": "b1ad3ef604bdbbb5712326ac77cdd19c87d8d78b5ce4510f62b57a7cc1f205c8",
+      "ms": 80.70000000298023,
+      "profile": "2.0.0-rc.2",
+      "geom": {
+        "geometries": 171,
+        "textures": 63
+      },
+      "camera": [
+        "glass",
+        [
+          0.12,
+          1.4,
+          5.87
+        ],
+        [
+          -2.55,
+          1.36,
+          2.72
+        ],
+        44
+      ],
+      "mae": 0,
+      "n": 0,
+      "max": 0
+    },
+    "garden": {
+      "sha256": "0905c0b2292b9baa9cd3d6174597e3cf1335c51065ff847532e2e675a0c7020c",
+      "ms": 73.09999999403954,
+      "profile": "2.0.0-rc.2",
+      "geom": {
+        "geometries": 171,
+        "textures": 63
+      },
+      "camera": [
+        "garden",
+        [
+          0,
+          1.48,
+          4.43
+        ],
+        [
+          -2.36,
+          1.13,
+          10.85
+        ],
+        60
+      ],
+      "mae": 0,
+      "n": 0,
+      "max": 0
+    },
+    "kitchen": {
+      "sha256": "fe09979cb4ed5b73b93ebeb88a3f54a54a1c1ba44b5c1e1fcad44592bddb9c89",
+      "ms": 56,
+      "profile": "2.0.0-rc.2",
+      "geom": {
+        "geometries": 171,
+        "textures": 63
+      },
+      "camera": [
+        "kitchen",
+        [
+          -1.22,
+          1.43,
+          1.22
+        ],
+        [
+          -1.66,
+          1.35,
+          -2.27
+        ],
+        53
+      ],
+      "mae": 0,
+      "n": 0,
+      "max": 0
+    },
+    "bath": {
+      "sha256": "f566601132071b23461293a09f37d1e6fdfcf043b7b069618246a214d3293b15",
+      "ms": 77.70000000298023,
+      "profile": "2.0.0-rc.2",
+      "geom": {
+        "geometries": 171,
+        "textures": 65
+      },
+      "camera": [
+        "bath",
+        [
+          1.78,
+          1.46,
+          -0.73
+        ],
+        [
+          2.35,
+          1.28,
+          -2.37
+        ],
+        75
+      ],
+      "mae": 0,
+      "n": 0,
+      "max": 0
+    }
+  },
+  "inputs": {
+    "src/backend.js": "81a93e146c6b68eb938de74c3ca7a45e9b7eeb9ed28fa5a007cfe2e2d401de94",
+    "src/day.js": "93115d736db82a3f5c29557d2da022b9cea4faf72562b3268955c98c92d3f897",
+    "src/facade.js": "9c6c90e26ed1b829c9913bfbb44f54b6ad2e5c424f93757a609eb4bf2e9e37e0",
+    "src/pane.js": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
+    "src/probes.js": "cea0cdfb7c45261d2763c31ef1c7934b5710b7438d7a3822f6667ce055a281ae",
+    "src/optics.js": "e3c0e114bafc966a1bccd58f36e1913516d300c8ff1b457046d8412d4154f63d",
+    "src/contract.js": "5c51d66a98ba52e3a44d01687211692cfa913233b3dd22fff5f452ae6865a86d",
+    "src/lighting.js": "b0002f4f124594317bd34510192e14e6cf47985f69c6b9aa8974abec73d92451",
+    "src/layout.js": "19ddfb5bb8334458664d1b4d94f8bd49cf2df0dbdaba9129ce7e31ee58998d7d",
+    "src/decode.js": "21e437c1f6fe7819c3ec123a414be92206959f5ae5f6ea06984203d741fc8585",
+    "src/streams.js": "f72470a6bdf9ef3385932227762e268c2ba90c2ebe238fe788f2bc7eef7374e5",
+    "src/residency.js": "fc4f408c642ce0ee9aeae59099d15e6e2851bf2c124de7eda6c36718d4b97edc",
+    "src/tiers.json": "3e0306ec12ac90c7d34cfa531442839cfff044e5906b17455ae8134b505185b6",
+    "src/look.js": "39777352ed340ddc25ff12052ff1f859a83de6e76bbd9ea559a3a537d3cd4ae0",
+    "src/recipes.json": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
+    "src/materials.js": "fe51635d5e8764acd2e62d7200d5f7b83179e1b9e7f337da3da532ef7688f438",
+    "src/index.js": "24501d90f1ff146e060c93bb8814728e3d0da454c570f9d01ffd6cd9f506522f"
+  }
+}

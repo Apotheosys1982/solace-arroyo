@@ -1,0 +1,30 @@
+{
+  "name": "BARROS Solace — Arroyo",
+  "short_name": "Arroyo",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0B513B",
+  "background_color": "#F5F7F4",
+  "icons": [
+    {
+      "src": "https://barros-arroyo.netlify.app/barros-192-dd613f469f.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-arroyo.netlify.app/barros-512-27be49160b.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-arroyo.netlify.app/barros-512-27be49160b.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

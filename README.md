@@ -32,3 +32,9 @@ This showcase contains the playable build, in-engine captures and an edited walk
 ---
 
 **More from BARROS Spatial** &nbsp; [Frontier Ground](https://github.com/Apotheosys1982/frontier-ground) · [Aether Observatory — Ascendant](https://github.com/Apotheosys1982/aether-observatory) · [WHITEOUT — Beyond the Ridge](https://github.com/Apotheosys1982/whiteout-beyond-the-ridge)
+
+## Public presentation
+
+[Open Solace — Arroyo](https://barros-arroyo.netlify.app/) · [Install identity and release notes](presentation/RELEASE.md)
+
+[![Public preview for Solace — Arroyo](presentation/files/barros-card-7f80310ece.jpg)](https://barros-arroyo.netlify.app/)
